@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Заголовок -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🗺️ Карта"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Информация -->
+    <TextView
+        android:id="@+id/tvInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Загрузка..."
+        android:textSize="14sp"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Кнопка: Построить маршрут (для админа) -->
+    <Button
+        android:id="@+id/btnBuildRoute"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🛤️ Построить маршрут"
+        android:layout_marginBottom="8dp"
+        android:visibility="gone"/>
+
+    <!-- Кнопка: Сохранить маршрут (для админа) -->
+    <Button
+        android:id="@+id/btnSaveRoute"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="💾 Сохранить маршрут"
+        android:layout_marginBottom="16dp"
+        android:visibility="gone"/>
+
+    <!-- Разделитель -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="#CCCCCC"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- ScrollView для прокрутки списка маршрутов -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <!-- Контейнер для маршрутов (ОБЯЗАТЕЛЬНО!) -->
+        <LinearLayout
+            android:id="@+id/routesContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </ScrollView>
+
+    <!-- Кнопка: Назад -->
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🔙 Назад"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>
